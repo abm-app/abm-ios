@@ -32,7 +32,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     versionCode: 1,
     googleServicesFile: './google-services.json',
     adaptiveIcon: {
-      foregroundImage: './assets/icon.png',
+      foregroundImage: './assets/adaptive-icon.png',
       backgroundColor: '#ffffff',
     },
   },
